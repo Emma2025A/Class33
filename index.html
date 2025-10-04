@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>Palindrome</title>
+    </head>
+    <body>
+        <script>
+            function palindrome(manystrings){
+                var input=manystrings.replace(/[^A-Z0-9]/ig,"").toLowerCase();
+                var reverse=input.split("").reverse().join("");
+                if ( input===reverse){
+                    document.write("<div>"+manystrings+" is a palindrome.</div>");
+                }
+                else {
+                    document.write("<div>"+manystrings+" is not a palindrome.</div>");
+                }
+            }
+            palindrome("@@");
+        </script>
+    </body>
+</html>
